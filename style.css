@@ -55,6 +55,12 @@ p.signup a{
   display: flex;
    text-align: center;
 }
+.search-bar.emailw{
+  width: 415px; /*extra size for the hidden image*/
+  margin-left: 50px;
+  margin-top: 20px;
+}
+
 .inputsearch{
   background-color: #f0f0f0;
   border-radius: 62px;
@@ -153,10 +159,12 @@ p.find-clothes{
 .clip-rounded {
   overflow: hidden;
 }
-
-  
- @media (min-width: 576px) {
-  .thenavbar{
+.emailinput{
+  width: 350px;
+  height: 48px;
+}
+@media (max-width: 576px) {
+    .thenavbar{
     width: 900px;
   }
   .navbar {
@@ -164,12 +172,6 @@ p.find-clothes{
   padding-right: 100px;
   background-color: rgb(247, 247, 247);
 }
-
-
-
-} 
-
-@media (max-width: 576px) {
   p.signup {
     font-size: 12px;
   }
@@ -178,6 +180,10 @@ p.find-clothes{
   }
  .search-bar{
   display: none;
+ }
+ .search-bar.search-bar.emailw{
+  display: block;
+  
  }
  .search-icon-small{
   display: inline;
