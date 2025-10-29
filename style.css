@@ -1,26 +1,11 @@
-/* body::before {
-  display: block;
-  content: '';
-  height: 60px;
-}
-
-#map {
-  width: 100%;
-  height: 100%;
-  border-radius: 10px;
-}
-@media (min-width: 768px) {
-  .news-input {
-    width: 50%;
-  }
-} 
-*/
 body{
-  background-color: rgb(92, 79, 140);
+  background-color:#ffffff;
   margin: 0;
   padding: 0;
 }
-
+.sectionfind{
+  background-color: #f0f0f0;
+}
 p{
   font-family: 'Satoshi', sans-serif;
   font-weight: 400;
@@ -40,6 +25,17 @@ p{
   font-weight: 500;
   font-display: swap;
 }
+
+
+@font-face {
+  font-family: "IntegralCF";
+  src: url("fonts/Fontspring-DEMO-integralcf-bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
 p.signup{
   font-family: 'Satoshi', sans-serif;
   font-weight: 400;
@@ -57,6 +53,7 @@ p.signup a{
   height: 48px;
   width: 577px;
   display: flex;
+   text-align: center;
 }
 .inputsearch{
   background-color: #f0f0f0;
@@ -73,6 +70,105 @@ p.signup a{
   display: none;
 }
 
+.brand-logo{
+  max-height: 40px;
+  width: auto;
+  filter: brightness(0) invert(1); /* keeps logos white on dark bg if needed */
+  transition: transform 0.3s ease;
+}
+
+
+/*Find Clothes section*/
+h1.find-clothes{
+  font-size: 64px;
+  font-family: IntegralCF ;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #000;
+  margin-bottom:20px ;
+  margin-top: 20px;
+
+}
+p.find-clothes{
+  font-size: 16px;
+  font-family: Satoshi ;
+  font-weight: 400;
+  margin-bottom:20px ;
+  line-height: 24px;
+  opacity: .6;
+}
+.image-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* The cropping container */
+.img-container {
+  height: 663px; /* adjust to match your Figma height */
+  width: 100%;
+  overflow: hidden; /* hides the bottom part */
+}
+
+/* Image styling */
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* crops instead of stretches */
+  object-position: top; /* keeps the top visible, crops from bottom */
+}
+
+.shopnow{
+  width: 210px;
+  height: 52px;
+  margin: 16px 54px 16px 54px;
+}
+.discount-badge {
+  background-color: rgba(255, 59, 48, 0.3); /* red with 30% opacity */
+  color: red;
+  font-size: 0.8rem;         
+}
+
+.browseBy{
+  background-color: #f0f0f0;
+}
+.cartitle{
+  color: #000;
+}
+/********************************/
+/* crop the image from right and move it to right  */
+.imgLarge {
+  /* width: 100%;
+  height: 100%; */
+  overflow: hidden;
+}
+.imgLarge img{
+  object-fit: cover;
+  width: 100%;
+  height: 240px;
+  object-position: center left;
+
+}
+
+.clip-rounded {
+  overflow: hidden;
+}
+
+  
+ @media (min-width: 576px) {
+  .thenavbar{
+    width: 900px;
+  }
+  .navbar {
+  padding-left: 100px;
+  padding-right: 100px;
+  background-color: rgb(247, 247, 247);
+}
+
+
+
+} 
+
 @media (max-width: 576px) {
   p.signup {
     font-size: 12px;
@@ -85,7 +181,36 @@ p.signup a{
  }
  .search-icon-small{
   display: inline;
-  
 }
-  
+.image200{
+  display: none;
+}
+h1.find-clothes{
+  font-size: 36px;
+  margin:0px 0px 20px ;
+  line-height: 34px;
+  text-align: center;
+}
+.brand-logo{
+ max-height: 20px;
+}
+.brand-bar .brands {
+    justify-content: center; 
+    flex-wrap: wrap;         
+    gap: 1rem;              
+  }
+  .img-container {
+  height: 527px; 
+}
+.browseBy{
+  width: 340px;
+}
+  .imgLarge img{
+ height: 150px;
+ object-position: center top;
+ padding-right: 20px;
+}
+.imgLarge{
+  width: 340px;
+}
 }
