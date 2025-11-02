@@ -35,6 +35,10 @@ p{
   font-display: swap;
 }
 
+.h1class{
+  font-family:'IntegralCF',sans-serif ;
+  font-size: 48px;
+}
 
 p.signup{
   font-family: 'Satoshi', sans-serif;
@@ -163,15 +167,48 @@ p.find-clothes{
   width: 350px;
   height: 48px;
 }
+
+.reviews-title{
+  font-family: "IntegralCF", sans-serif;
+  font-weight: 700;
+  letter-spacing:.5px;
+  line-height:1;
+  font-size: clamp(24px, 4.2vw, 40px);
+}
+
+.reviews-track{
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 1rem;
+  padding-bottom: .5rem; /* room for shadow fade if added */
+}
+
+.review-card{
+  scroll-snap-align: start;
+  border-radius: 16px;
+  border: 1px solid rgba(0,0,0,.1);
+}
+
+
+
+/* tablet: show 2 */
+
+
 @media (max-width: 576px) {
+.h1class{
+  font-size: 32px;
+}
+  .reviews-track{
+    grid-auto-columns: calc((100% - 1.25rem) / 2);
+  }
     .thenavbar{
     width: 900px;
   }
-  .navbar {
-  padding-left: 100px;
-  padding-right: 100px;
-  background-color: rgb(247, 247, 247);
-}
+
   p.signup {
     font-size: 12px;
   }
